@@ -9,6 +9,7 @@ int decimal = 0;
 int pow = 1;
 
 
+
 while(n > 0 ){
     int lastDig = n % 10;
     decimal = decimal + (lastDig * pow);
