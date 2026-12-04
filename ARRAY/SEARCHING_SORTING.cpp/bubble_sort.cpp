@@ -8,6 +8,7 @@ void printArr(int arr[], int n)
         cout << arr[i] << ", ";
     }
     cout << endl;
+    
 }
 
 void bubbleSort(int arr[], int n ){
