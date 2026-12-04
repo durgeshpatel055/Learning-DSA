@@ -17,7 +17,6 @@ int trapping_water(int *heights, int n)
 
 
 
-
     int waterTrapped = 0;
     for (int i = 0; i < n; i++)
     {
