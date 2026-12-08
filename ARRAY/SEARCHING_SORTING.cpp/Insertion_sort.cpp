@@ -9,8 +9,6 @@ void printArr(int arr[], int n){
    cout<<endl;
 }
 
-
-
 // function to do insertion sorting
 void Insertionsort(int arr[], int n ){
 
@@ -28,8 +26,6 @@ void Insertionsort(int arr[], int n ){
 
 
 }
-
-
 
 int main(){
   int arr[] = {5,4,1,3,2};
