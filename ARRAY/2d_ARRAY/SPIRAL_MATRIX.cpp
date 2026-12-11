@@ -8,26 +8,40 @@ void spiral_matrix(int matrix[4][4], int n , int m){
   int erow = n-1;
   int ecol = m-1;
 
-//   top
-  for(int j=scol; j<=ecol; j++){
-     cout<< matrix[srow][j];
-  }
 
-//   right
-   for(int i= srow+1; i<=erow; i++){
-      cout<<matrix[i][ecol];
-   }
+  while(srow <= erow && scol <= ecol){
 
-//   bottom 
-   for(int j = ecol-1; j>=scol; j--){
-      cout<<matrix[erow][j];
-   }
+     //   top
+     for(int j=scol; j<=ecol; j++){
+        cout<< matrix[srow][j]<<" ";
+      }
+      
+      //   right
+      for(int i= srow+1; i<=erow; i++){
+         cout<<matrix[i][ecol]<<" ";
+      }  
+   
+      //   bottom 
+       for(int j = ecol-1; j>=scol; j--){
+         if(srow == erow){
+            break;
+         }
+         cout<<matrix[erow][j]<<" ";
+     }
+   
+        //   left
+       for(int i = erow-1; i>=srow+1; i--){
+         if(scol == ecol){
+            break;
+         }
+         cout<<matrix[i][scol]<<" ";
+     }
 
-//   left
-   for(int i = erow-1; i>=srow+1; i--){
-    cout<<matrix[i][scol];
-   }
+     srow++; scol++;
+     erow--; ecol--;
 
+
+}
 }
 
 
@@ -38,7 +52,7 @@ int main(){
                       {13,14,15,16}};
    
   int n = 4, m = 4;                     
-spiral_matrix(matrix, n, m);
+  spiral_matrix(matrix, n, m);
 
 
     return 0;
