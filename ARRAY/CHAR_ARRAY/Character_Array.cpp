@@ -1,4 +1,6 @@
 #include<iostream>
+#include<cstring>
+
 using namespace std;
 
 
@@ -16,9 +18,13 @@ int main(){
 //   cout<<"length : "<<strlen(sentence);
 
 
+//Cstring functions:-
 
+// char str1[100] = "men";
+// char str2[] = " star";
 
-
+// strcat(str1, str2);
+// cout<<str1;
 
 
 
