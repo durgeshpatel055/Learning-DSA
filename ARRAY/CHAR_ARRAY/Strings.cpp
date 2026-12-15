@@ -4,9 +4,10 @@ using namespace  std;
 
 
 int main(){
-    string str;
-    getline(cin, str, '&');
-    cout<<str<<endl;
+    string str = "durgesh patel";
+    cout<<str.length();
+    // getline(cin, str, '&');
+    // cout<<str<<endl;
 
     return 0;
 }
