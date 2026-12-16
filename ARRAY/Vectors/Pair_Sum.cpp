@@ -24,7 +24,6 @@ vector<int> pairsum(vector<int> vec,int target){
 
 }
 
-
 int main(){
 vector<int> vec = {3,6,11,15};
 int target = 21;
