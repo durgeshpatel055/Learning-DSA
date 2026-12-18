@@ -28,7 +28,6 @@ bool isAnagram(string str1, string str2){
 
 }
 
-
 int main(){
    string str1 = "anagram";
    string str2 = "nagaram";
