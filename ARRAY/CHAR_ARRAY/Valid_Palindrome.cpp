@@ -18,6 +18,7 @@ int end = n-1;
     return true;
 }
 
+
 int main(){
     char word[] = "madam";
     ValidPalindrome(word,strlen(word));
