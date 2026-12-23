@@ -24,7 +24,6 @@ void Insertionsort(int arr[], int n ){
  }
   printArr(arr,n); //function call
 
-
 }
 
 int main(){
