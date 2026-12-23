@@ -20,7 +20,6 @@ public:
         return name;
     }
 
-
 };
 int main(){
 Student s1("Durgesh patel");
