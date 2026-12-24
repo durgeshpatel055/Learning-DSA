@@ -15,7 +15,7 @@ public:
         cout<<(cgpa * 10)<<" % ";
      }
 
-            // Setters
+            // Setters function
             void SetName(string UpdateName){
             name = UpdateName;
             }
@@ -25,7 +25,7 @@ public:
             }
 
 
-            // Getters
+            // Getters functions
             string getName(){
             return name;
             }
