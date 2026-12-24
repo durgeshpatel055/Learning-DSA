@@ -16,6 +16,7 @@ void maxProfit(int *prices, int n){
 
   }
   
+  
 
 cout<<"max profit = "<<maxProfit;
 
