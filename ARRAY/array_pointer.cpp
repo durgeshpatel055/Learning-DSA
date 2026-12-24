@@ -15,6 +15,7 @@ int main(){
     cout<<ptr<<"\n";
     ptr--;
 
+    
     // back initial address 
     cout<<ptr<<"\n";
     
